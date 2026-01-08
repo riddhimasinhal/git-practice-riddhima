@@ -1,3 +1,4 @@
 Riddhima Sinhal
 Favorite programming language: C++
 What I learned in this lesson: Basics of Git such as init, add, commit, and push.
+Useful Git command: git status
